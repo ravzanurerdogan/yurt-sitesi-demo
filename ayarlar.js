@@ -1,18 +1,14 @@
 // =====================================================================
-//  SİTE AYARLARI
-//  Sitedeki tüm içerik (duyurular, etkinlikler, fotoğraflar, videolar...)
-//  Google E-Tablo'dan okunur. Buraya iki sayfanın "Web'de yayınla"
-//  CSV linkleri yapıştırılır. Linkler boşsa ya da tabloya ulaşılamazsa
-//  site, eski içeriklerin yedeğini (eski-icerikler.csv) gösterir.
+//  SİTE AYARLARI (demo)
+//  Hocaların form ile eklediği içerikler bu Google E-Tablo'dan okunur.
 // =====================================================================
 window.AYARLAR = {
-  // Tablodaki "Eski İçerikler" sayfasının linki
+  // Eski içerikler: boş bırakıldı, site eski-icerikler.csv dosyasını kullanır
   ESKI_ICERIK_TABLOSU: "",
 
-  // Tablodaki "Form Yanıtları" sayfasının linki (hocaların form ile ekledikleri)
-  YENI_ICERIK_TABLOSU: "",
+  // Formdan gelen yanıtların tablosu (Web'de yayınla > CSV)
+  YENI_ICERIK_TABLOSU: "https://docs.google.com/spreadsheets/d/e/2PACX-1vSCQUVCgdYf4Z3RvZRrtF-_i6iPU3L7rK5E_2P4uHE99DDMvg2oPqoHCFQVxL5ltqcZ5ztylzbQmAvh/pub?gid=407899281&single=true&output=csv",
 
-  // Hocaların içerik eklediği formun linki. Doldurulursa sayfanın en altında
-  // küçük bir "İçerik ekle (hocalar için)" bağlantısı çıkar.
-  FORM_ADRESI: ""
+  // Hocaların içerik eklediği form
+  FORM_ADRESI: "https://docs.google.com/forms/d/e/1FAIpQLScD3nJIQ-zMq6n2D_hKyvoGtgu-co2SaLXujMwnTBDGQDqKEw/viewform"
 };
